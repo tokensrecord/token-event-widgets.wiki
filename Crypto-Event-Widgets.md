@@ -1,5 +1,7 @@
 # Crypto Event Widgets
 
+To add widget to your website copy HTML code of the widget and add it into your website code.
+
 Widgets with crypto events for project, crypto exchanges, release, community events.
 
 Right now there several widgets available that you can place on your website.
